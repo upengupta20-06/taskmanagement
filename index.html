@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Task Manager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>TaskFlow</h2>
+    <nav>
+      <button class="filter active" data-filter="all">All Tasks</button>
+      <button class="filter" data-filter="active">Active</button>
+      <button class="filter" data-filter="completed">Completed</button>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <header class="header">
+      <h1>My Tasks</h1>
+      <div class="header-right">
+        <span id="taskCount">0 Tasks</span>
+        <span id="clock">00:00:00</span>
+      </div>
+    </header>
+
+    <!-- Task Input -->
+    <div class="task-form">
+      <input id="taskInput" placeholder="Task title..." />
+      <input type="datetime-local" id="dueDate" />
+      <button id="addTaskBtn">Add Task</button>
+      <button id="voiceBtn">🎤</button>
+    </div>
+
+    <!-- Task Container -->
+    <div id="taskContainer" class="task-container"></div>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
